@@ -1,0 +1,827 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="JUnit Jupiter" tests="127" skipped="0" failures="0" errors="0" time="24.097" hostname="vm" timestamp="2026-12-18T05:07:27">
+<properties>
+<property name="file.encoding" value="UTF-8"/>
+<property name="file.separator" value="/"/>
+<property name="http.nonProxyHosts" value="localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local"/>
+<property name="https.proxyHost" value="127.0.0.1"/>
+<property name="https.proxyPort" value="41939"/>
+<property name="java.class.path" value="lib/test/junit-platform-console-standalone-6.1.3.jar"/>
+<property name="java.class.version" value="65.0"/>
+<property name="java.home" value="/usr/lib/jvm/java-21-openjdk-amd64"/>
+<property name="java.io.tmpdir" value="/tmp"/>
+<property name="java.library.path" value="/usr/java/packages/lib:/usr/lib/x86_64-linux-gnu/jni:/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/usr/lib/jni:/lib:/usr/lib"/>
+<property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+<property name="java.runtime.version" value="21.0.13.1+2-1-24.04.1-Ubuntu"/>
+<property name="java.specification.name" value="Java Platform API Specification"/>
+<property name="java.specification.vendor" value="Oracle Corporation"/>
+<property name="java.specification.version" value="21"/>
+<property name="java.vendor" value="Ubuntu"/>
+<property name="java.vendor.url" value="https://ubuntu.com/"/>
+<property name="java.vendor.url.bug" value="https://bugs.launchpad.net/ubuntu/+source/openjdk-21"/>
+<property name="java.version" value="21.0.13.1"/>
+<property name="java.version.date" value="2026-11-17"/>
+<property name="java.vm.compressedOopsMode" value="Zero based"/>
+<property name="java.vm.info" value="mixed mode, sharing"/>
+<property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+<property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+<property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+<property name="java.vm.specification.version" value="21"/>
+<property name="java.vm.vendor" value="Ubuntu"/>
+<property name="java.vm.version" value="21.0.13.1+2-1-24.04.1-Ubuntu"/>
+<property name="javax.net.ssl.trustStore" value="/etc/ssl/certs/java/cacerts"/>
+<property name="javax.net.ssl.trustStoreType" value="JKS"/>
+<property name="jdk.debug" value="release"/>
+<property name="jdk.http.auth.proxying.disabledSchemes" value=""/>
+<property name="jdk.http.auth.tunneling.disabledSchemes" value=""/>
+<property name="junit.docs.version" value="6.1.3"/>
+<property name="line.separator" value="&#10;"/>
+<property name="native.encoding" value="ANSI_X3.4-1968"/>
+<property name="os.arch" value="amd64"/>
+<property name="os.name" value="Linux"/>
+<property name="os.version" value="6.18.44-fc-v2836"/>
+<property name="path.separator" value=":"/>
+<property name="stderr.encoding" value="ANSI_X3.4-1968"/>
+<property name="stdout.encoding" value="ANSI_X3.4-1968"/>
+<property name="sun.arch.data.model" value="64"/>
+<property name="sun.boot.library.path" value="/usr/lib/jvm/java-21-openjdk-amd64/lib"/>
+<property name="sun.cpu.endian" value="little"/>
+<property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+<property name="sun.java.command" value="lib/test/junit-platform-console-standalone-6.1.3.jar execute -cp out:out-test:lib/flatlaf-3.8.jar:lib/flatlaf-fonts-inter-4.1.jar:lib/slf4j-api-2.0.17.jar:lib/slf4j-nop-2.0.17.jar:lib/sqlite-jdbc-3.55.0.0.jar: --scan-classpath out-test --details=tree --reports-dir evidence/junit"/>
+<property name="sun.java.launcher" value="SUN_STANDARD"/>
+<property name="sun.jnu.encoding" value="ANSI_X3.4-1968"/>
+<property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+<property name="user.country" value="US"/>
+<property name="user.dir" value="/home/user/Final-Exam-OOP"/>
+<property name="user.home" value="/root"/>
+<property name="user.language" value="en"/>
+<property name="user.name" value="root"/>
+<property name="user.timezone" value="Etc/UTC"/>
+</properties>
+<testcase name="zeroLimit()" classname="livequiz.server.ScoringTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.ScoringTest]/[method:zeroLimit()]
+display-name: JUnit Jupiter > ScoringTest > TC-S03 a zero time limit cannot divide by zero
+]]></system-out>
+</testcase>
+<testcase name="firstAnswerStands()" classname="livequiz.server.GameRoomTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.GameRoomTest]/[method:firstAnswerStands()]
+display-name: JUnit Jupiter > GameRoomTest > TC-R12 the second answer to the same question is ignored
+]]></system-out>
+</testcase>
+<testcase name="connectionRefused()" classname="livequiz.net.NetworkIntegrationTest" time="0.01">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.net.NetworkIntegrationTest]/[method:connectionRefused()]
+display-name: JUnit Jupiter > NetworkIntegrationTest > TC-N07 no server at that address: connect fails with an IOException, not a hang
+]]></system-out>
+</testcase>
+<testcase name="roundTrip()" classname="livequiz.common.JsonTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.common.JsonTest]/[method:roundTrip()]
+display-name: JUnit Jupiter > JsonTest > TC-J01 objects, lists, numbers, booleans and null survive a round trip
+]]></system-out>
+</testcase>
+<testcase name="errorsAreReported()" classname="livequiz.net.NetworkIntegrationTest" time="0.012">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.net.NetworkIntegrationTest]/[method:errorsAreReported()]
+display-name: JUnit Jupiter > NetworkIntegrationTest > TC-N03 a wrong PIN and a player trying host commands get clear errors
+]]></system-out>
+</testcase>
+<testcase name="joinAfterStartRefused()" classname="livequiz.server.GameRoomTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.GameRoomTest]/[method:joinAfterStartRefused()]
+display-name: JUnit Jupiter > GameRoomTest > TC-R05 nobody can join once the game has started
+]]></system-out>
+</testcase>
+<testcase name="revealCounts()" classname="livequiz.server.GameRoomTest" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.GameRoomTest]/[method:revealCounts()]
+display-name: JUnit Jupiter > GameRoomTest > TC-R16 the reveal counts each answer
+]]></system-out>
+</testcase>
+<testcase name="silentClientTimesOut()" classname="livequiz.net.NetworkIntegrationTest" time="15.022">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.net.NetworkIntegrationTest]/[method:silentClientTimesOut()]
+display-name: JUnit Jupiter > NetworkIntegrationTest > TC-N05 client down → server knows: a silent client is dropped after the 15 s timeout
+]]></system-out>
+</testcase>
+<testcase name="validQuestion()" classname="livequiz.common.QuizValidationTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.common.QuizValidationTest]/[method:validQuestion()]
+display-name: JUnit Jupiter > QuizValidationTest > TC-V01 a normal question is valid
+]]></system-out>
+</testcase>
+<testcase name="textLength()" classname="livequiz.common.QuizValidationTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.common.QuizValidationTest]/[method:textLength()]
+display-name: JUnit Jupiter > QuizValidationTest > TC-V05 question text: empty and 201 characters fail, 200 passes
+]]></system-out>
+</testcase>
+<testcase name="endInLobby()" classname="livequiz.server.GameRoomTest" time="0.002">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.GameRoomTest]/[method:endInLobby()]
+display-name: JUnit Jupiter > GameRoomTest > TC-R21 END in the lobby closes the room and tells the players
+]]></system-out>
+</testcase>
+<testcase name="playerRejoin()" classname="livequiz.server.GameRoomTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.GameRoomTest]/[method:playerRejoin()]
+display-name: JUnit Jupiter > GameRoomTest > TC-R25 a player who drops can rejoin with their token and keeps their score
+]]></system-out>
+</testcase>
+<testcase name="textPairs()" classname="livequiz.client.ui.ThemeContrastTest" time="0.004">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.client.ui.ThemeContrastTest]/[method:textPairs()]
+display-name: JUnit Jupiter > ThemeContrastTest > TC-A03 body, muted, link and status text pass AA on their backgrounds
+]]></system-out>
+</testcase>
+<testcase name="uniquePins()" classname="livequiz.server.RoomManagerConcurrencyTest" time="0.017">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.RoomManagerConcurrencyTest]/[method:uniquePins()]
+display-name: JUnit Jupiter > RoomManagerConcurrencyTest > TC-M04 100 rooms opened at once all get different PINs
+]]></system-out>
+</testcase>
+<testcase name="hostGraceExpires()" classname="livequiz.server.GameRoomTest" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.GameRoomTest]/[method:hostGraceExpires()]
+display-name: JUnit Jupiter > GameRoomTest > TC-R31 a host who never comes back ends the game after 60 s
+]]></system-out>
+</testcase>
+<testcase name="targetSize()" classname="livequiz.client.ui.ThemeContrastTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.client.ui.ThemeContrastTest]/[method:targetSize()]
+display-name: JUnit Jupiter > ThemeContrastTest > TC-A05 touch targets are at least 44 px
+]]></system-out>
+</testcase>
+<testcase name="pausedTimeNotCounted()" classname="livequiz.server.GameRoomTest" time="0.002">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.GameRoomTest]/[method:pausedTimeNotCounted()]
+display-name: JUnit Jupiter > GameRoomTest > TC-R30 paused time does not lower a player's points
+]]></system-out>
+</testcase>
+<testcase name="concurrentJoins()[1]" classname="livequiz.server.RoomManagerConcurrencyTest" time="0.036">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.RoomManagerConcurrencyTest]/[test-template:concurrentJoins()]/[test-template-invocation:#1]
+display-name: JUnit Jupiter > RoomManagerConcurrencyTest > TC-M01 60 players joining at once all get in, with unique ids > repetition 1 of 5
+]]></system-out>
+</testcase>
+<testcase name="countdownThenQuestion()" classname="livequiz.server.GameRoomTest" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.GameRoomTest]/[method:countdownThenQuestion()]
+display-name: JUnit Jupiter > GameRoomTest > TC-R09 start shows a countdown, then the question after 3 s
+]]></system-out>
+</testcase>
+<testcase name="concurrentJoins()[2]" classname="livequiz.server.RoomManagerConcurrencyTest" time="0.031">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.RoomManagerConcurrencyTest]/[test-template:concurrentJoins()]/[test-template-invocation:#2]
+display-name: JUnit Jupiter > RoomManagerConcurrencyTest > TC-M01 60 players joining at once all get in, with unique ids > repetition 2 of 5
+]]></system-out>
+</testcase>
+<testcase name="concurrentJoins()[3]" classname="livequiz.server.RoomManagerConcurrencyTest" time="0.025">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.RoomManagerConcurrencyTest]/[test-template:concurrentJoins()]/[test-template-invocation:#3]
+display-name: JUnit Jupiter > RoomManagerConcurrencyTest > TC-M01 60 players joining at once all get in, with unique ids > repetition 3 of 5
+]]></system-out>
+</testcase>
+<testcase name="concurrentJoins()[4]" classname="livequiz.server.RoomManagerConcurrencyTest" time="0.022">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.RoomManagerConcurrencyTest]/[test-template:concurrentJoins()]/[test-template-invocation:#4]
+display-name: JUnit Jupiter > RoomManagerConcurrencyTest > TC-M01 60 players joining at once all get in, with unique ids > repetition 4 of 5
+]]></system-out>
+</testcase>
+<testcase name="badEnvelopes()" classname="livequiz.common.MessageTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.common.MessageTest]/[method:badEnvelopes()]
+display-name: JUnit Jupiter > MessageTest > TC-P04 bad envelopes are refused with ProtocolException
+]]></system-out>
+</testcase>
+<testcase name="concurrentJoins()[5]" classname="livequiz.server.RoomManagerConcurrencyTest" time="0.02">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.RoomManagerConcurrencyTest]/[test-template:concurrentJoins()]/[test-template-invocation:#5]
+display-name: JUnit Jupiter > RoomManagerConcurrencyTest > TC-M01 60 players joining at once all get in, with unique ids > repetition 5 of 5
+]]></system-out>
+</testcase>
+<testcase name="joinInLobby()" classname="livequiz.server.GameRoomTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.GameRoomTest]/[method:joinInLobby()]
+display-name: JUnit Jupiter > GameRoomTest > TC-R01 a player can join in the lobby and receives a token
+]]></system-out>
+</testcase>
+<testcase name="onlyHostStarts()" classname="livequiz.server.GameRoomTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.GameRoomTest]/[method:onlyHostStarts()]
+display-name: JUnit Jupiter > GameRoomTest > TC-R08 only the host can start the game
+]]></system-out>
+</testcase>
+<testcase name="escapes()" classname="livequiz.common.JsonTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.common.JsonTest]/[method:escapes()]
+display-name: JUnit Jupiter > JsonTest > TC-J02 quotes, backslashes, newlines, emoji and non-Latin text are escaped safely
+]]></system-out>
+</testcase>
+<testcase name="unicodeEscapes()" classname="livequiz.common.JsonTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.common.JsonTest]/[method:unicodeEscapes()]
+display-name: JUnit Jupiter > JsonTest > TC-J03 \u escapes and surrogate pairs are decoded
+]]></system-out>
+</testcase>
+<testcase name="halfTimeScore()" classname="livequiz.server.GameRoomTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.GameRoomTest]/[method:halfTimeScore()]
+display-name: JUnit Jupiter > GameRoomTest > TC-R11 answering half way through earns 750
+]]></system-out>
+</testcase>
+<testcase name="staleTimerIgnored()" classname="livequiz.server.GameRoomTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.GameRoomTest]/[method:staleTimerIgnored()]
+display-name: JUnit Jupiter > GameRoomTest > TC-R33 a stale timer from an earlier phase does nothing
+]]></system-out>
+</testcase>
+<testcase name="badNamesRefused()" classname="livequiz.server.GameRoomTest" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.GameRoomTest]/[method:badNamesRefused()]
+display-name: JUnit Jupiter > GameRoomTest > TC-R03 names that are empty, too long or have symbols are refused
+]]></system-out>
+</testcase>
+<testcase name="reactions()" classname="livequiz.server.GameRoomTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.GameRoomTest]/[method:reactions()]
+display-name: JUnit Jupiter > GameRoomTest > TC-R24 only the allowed reactions are passed on
+]]></system-out>
+</testcase>
+<testcase name="halfLine()" classname="livequiz.net.NetworkIntegrationTest" time="0.013">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.net.NetworkIntegrationTest]/[method:halfLine()]
+display-name: JUnit Jupiter > NetworkIntegrationTest > TC-N10 the server keeps working after a client disappears mid-message
+]]></system-out>
+</testcase>
+<testcase name="emptyOption()" classname="livequiz.common.QuizValidationTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.common.QuizValidationTest]/[method:emptyOption()]
+display-name: JUnit Jupiter > QuizValidationTest > TC-V06 an empty answer is named in the message
+]]></system-out>
+</testcase>
+<testcase name="badLineKeepsConnection()" classname="livequiz.net.NetworkIntegrationTest" time="0.01">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.net.NetworkIntegrationTest]/[method:badLineKeepsConnection()]
+display-name: JUnit Jupiter > NetworkIntegrationTest > TC-N02 a garbage line gets an ERROR and the connection stays usable
+]]></system-out>
+</testcase>
+<testcase name="typedGetters()" classname="livequiz.common.MessageTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.common.MessageTest]/[method:typedGetters()]
+display-name: JUnit Jupiter > MessageTest > TC-P03 missing or wrongly typed fields fall back to the default
+]]></system-out>
+</testcase>
+<testcase name="lateAnswerRefused()" classname="livequiz.server.GameRoomTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.GameRoomTest]/[method:lateAnswerRefused()]
+display-name: JUnit Jupiter > GameRoomTest > TC-R13 an answer after time is up is refused with TOO_LATE
+]]></system-out>
+</testcase>
+<testcase name="hostLeavesLobby()" classname="livequiz.server.GameRoomTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.GameRoomTest]/[method:hostLeavesLobby()]
+display-name: JUnit Jupiter > GameRoomTest > TC-R32 a host who leaves the lobby for good closes the room
+]]></system-out>
+</testcase>
+<testcase name="duplicateNameRefused()" classname="livequiz.server.GameRoomTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.GameRoomTest]/[method:duplicateNameRefused()]
+display-name: JUnit Jupiter > GameRoomTest > TC-R02 a duplicate name is refused, ignoring case
+]]></system-out>
+</testcase>
+<testcase name="roomFull()" classname="livequiz.server.GameRoomTest" time="0.002">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.GameRoomTest]/[method:roomFull()]
+display-name: JUnit Jupiter > GameRoomTest > TC-R06 the room refuses the 61st player
+]]></system-out>
+</testcase>
+<testcase name="tooLong()" classname="livequiz.common.MessageTest" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.common.MessageTest]/[method:tooLong()]
+display-name: JUnit Jupiter > MessageTest > TC-P05 a line over 256 KiB is refused before it is parsed
+]]></system-out>
+</testcase>
+<testcase name="deepNesting()" classname="livequiz.common.JsonTest" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.common.JsonTest]/[method:deepNesting()]
+display-name: JUnit Jupiter > JsonTest > TC-J05 deeply nested input is refused instead of overflowing the stack
+]]></system-out>
+</testcase>
+<testcase name="badToken()" classname="livequiz.server.GameRoomTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.GameRoomTest]/[method:badToken()]
+display-name: JUnit Jupiter > GameRoomTest > TC-R26 an unknown token is refused
+]]></system-out>
+</testcase>
+<testcase name="update()" classname="livequiz.db.DatabaseTest" time="0.009">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.db.DatabaseTest]/[method:update()]
+display-name: JUnit Jupiter > DatabaseTest > TC-D03 saving again with the same id updates instead of copying
+]]></system-out>
+</testcase>
+<testcase name="concurrentAnswers()[1]" classname="livequiz.server.RoomManagerConcurrencyTest" time="0.019">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.RoomManagerConcurrencyTest]/[test-template:concurrentAnswers()]/[test-template-invocation:#1]
+display-name: JUnit Jupiter > RoomManagerConcurrencyTest > TC-M03 players answering at the same moment are all counted once > repetition 1 of 5
+]]></system-out>
+</testcase>
+<testcase name="concurrentAnswers()[2]" classname="livequiz.server.RoomManagerConcurrencyTest" time="0.008">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.RoomManagerConcurrencyTest]/[test-template:concurrentAnswers()]/[test-template-invocation:#2]
+display-name: JUnit Jupiter > RoomManagerConcurrencyTest > TC-M03 players answering at the same moment are all counted once > repetition 2 of 5
+]]></system-out>
+</testcase>
+<testcase name="concurrentAnswers()[3]" classname="livequiz.server.RoomManagerConcurrencyTest" time="0.009">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.RoomManagerConcurrencyTest]/[test-template:concurrentAnswers()]/[test-template-invocation:#3]
+display-name: JUnit Jupiter > RoomManagerConcurrencyTest > TC-M03 players answering at the same moment are all counted once > repetition 3 of 5
+]]></system-out>
+</testcase>
+<testcase name="concurrentAnswers()[4]" classname="livequiz.server.RoomManagerConcurrencyTest" time="0.008">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.RoomManagerConcurrencyTest]/[test-template:concurrentAnswers()]/[test-template-invocation:#4]
+display-name: JUnit Jupiter > RoomManagerConcurrencyTest > TC-M03 players answering at the same moment are all counted once > repetition 4 of 5
+]]></system-out>
+</testcase>
+<testcase name="concurrentAnswers()[5]" classname="livequiz.server.RoomManagerConcurrencyTest" time="0.01">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.RoomManagerConcurrencyTest]/[test-template:concurrentAnswers()]/[test-template-invocation:#5]
+display-name: JUnit Jupiter > RoomManagerConcurrencyTest > TC-M03 players answering at the same moment are all counted once > repetition 5 of 5
+]]></system-out>
+</testcase>
+<testcase name="playerReconnectsMidGame()" classname="livequiz.net.NetworkIntegrationTest" time="4.023">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.net.NetworkIntegrationTest]/[method:playerReconnectsMidGame()]
+display-name: JUnit Jupiter > NetworkIntegrationTest > TC-N08 a player whose connection drops mid-game is put back in automatically
+]]></system-out>
+</testcase>
+<testcase name="hostDropPauses()" classname="livequiz.server.GameRoomTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.GameRoomTest]/[method:hostDropPauses()]
+display-name: JUnit Jupiter > GameRoomTest > TC-R28 when the host drops the game pauses and the timer freezes
+]]></system-out>
+</testcase>
+<testcase name="wrongIsZero()" classname="livequiz.server.ScoringTest" time="0.011">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.ScoringTest]/[method:wrongIsZero()]
+display-name: JUnit Jupiter > ScoringTest > TC-S02 a wrong answer scores nothing however fast
+]]></system-out>
+</testcase>
+<testcase name="mapRoundTrip()" classname="livequiz.common.QuizValidationTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.common.QuizValidationTest]/[method:mapRoundTrip()]
+display-name: JUnit Jupiter > QuizValidationTest > TC-V08 a quiz survives the trip to a map and back
+]]></system-out>
+</testcase>
+<testcase name="sameNameRace()[4]" classname="livequiz.server.RoomManagerConcurrencyTest" time="0.006">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.RoomManagerConcurrencyTest]/[test-template:sameNameRace()]/[test-template-invocation:#4]
+display-name: JUnit Jupiter > RoomManagerConcurrencyTest > TC-M02 32 threads racing for the same name: exactly one wins > repetition 4 of 5
+]]></system-out>
+</testcase>
+<testcase name="sameNameRace()[3]" classname="livequiz.server.RoomManagerConcurrencyTest" time="0.01">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.RoomManagerConcurrencyTest]/[test-template:sameNameRace()]/[test-template-invocation:#3]
+display-name: JUnit Jupiter > RoomManagerConcurrencyTest > TC-M02 32 threads racing for the same name: exactly one wins > repetition 3 of 5
+]]></system-out>
+</testcase>
+<testcase name="sameNameRace()[5]" classname="livequiz.server.RoomManagerConcurrencyTest" time="0.009">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.RoomManagerConcurrencyTest]/[test-template:sameNameRace()]/[test-template-invocation:#5]
+display-name: JUnit Jupiter > RoomManagerConcurrencyTest > TC-M02 32 threads racing for the same name: exactly one wins > repetition 5 of 5
+]]></system-out>
+</testcase>
+<testcase name="saveAndFind()" classname="livequiz.db.DatabaseTest" time="0.008">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.db.DatabaseTest]/[method:saveAndFind()]
+display-name: JUnit Jupiter > DatabaseTest > TC-D02 save gives an id; find returns the same quiz
+]]></system-out>
+</testcase>
+<testcase name="sameNameRace()[2]" classname="livequiz.server.RoomManagerConcurrencyTest" time="0.006">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.RoomManagerConcurrencyTest]/[test-template:sameNameRace()]/[test-template-invocation:#2]
+display-name: JUnit Jupiter > RoomManagerConcurrencyTest > TC-M02 32 threads racing for the same name: exactly one wins > repetition 2 of 5
+]]></system-out>
+</testcase>
+<testcase name="sameNameRace()[1]" classname="livequiz.server.RoomManagerConcurrencyTest" time="0.01">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.RoomManagerConcurrencyTest]/[test-template:sameNameRace()]/[test-template-invocation:#1]
+display-name: JUnit Jupiter > RoomManagerConcurrencyTest > TC-M02 32 threads racing for the same name: exactly one wins > repetition 1 of 5
+]]></system-out>
+</testcase>
+<testcase name="persistence()" classname="livequiz.db.DatabaseTest" time="0.012">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.db.DatabaseTest]/[method:persistence()]
+display-name: JUnit Jupiter > DatabaseTest > TC-D07 data survives closing and reopening the file
+]]></system-out>
+</testcase>
+<testcase name="choiceOutOfRange()" classname="livequiz.server.GameRoomTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.GameRoomTest]/[method:choiceOutOfRange()]
+display-name: JUnit Jupiter > GameRoomTest > TC-R14 an answer index that does not exist is refused
+]]></system-out>
+</testcase>
+<testcase name="exportMissing()" classname="livequiz.db.DatabaseTest" time="0.154">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.db.DatabaseTest]/[method:exportMissing()]
+display-name: JUnit Jupiter > DatabaseTest > TC-D06 exporting a game that does not exist raises DataAccessException
+]]></system-out>
+</testcase>
+<testcase name="optionCount(int, boolean)[4]" classname="livequiz.common.QuizValidationTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.common.QuizValidationTest]/[test-template:optionCount(int, boolean)]/[test-template-invocation:#4]
+display-name: JUnit Jupiter > QuizValidationTest > TC-V02 a question needs 2 to 4 answers > "5" answers → valid="false"
+]]></system-out>
+</testcase>
+<testcase name="tieBreakBySpeed()" classname="livequiz.server.GameRoomTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.GameRoomTest]/[method:tieBreakBySpeed()]
+display-name: JUnit Jupiter > GameRoomTest > TC-R19 equal scores rank the faster player first
+]]></system-out>
+</testcase>
+<testcase name="quizRules()" classname="livequiz.common.QuizValidationTest" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.common.QuizValidationTest]/[method:quizRules()]
+display-name: JUnit Jupiter > QuizValidationTest > TC-V07 a quiz needs a title and 1 to 50 questions; problems name the question
+]]></system-out>
+</testcase>
+<testcase name="optionCount(int, boolean)[3]" classname="livequiz.common.QuizValidationTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.common.QuizValidationTest]/[test-template:optionCount(int, boolean)]/[test-template-invocation:#3]
+display-name: JUnit Jupiter > QuizValidationTest > TC-V02 a question needs 2 to 4 answers > "4" answers → valid="true"
+]]></system-out>
+</testcase>
+<testcase name="optionCount(int, boolean)[2]" classname="livequiz.common.QuizValidationTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.common.QuizValidationTest]/[test-template:optionCount(int, boolean)]/[test-template-invocation:#2]
+display-name: JUnit Jupiter > QuizValidationTest > TC-V02 a question needs 2 to 4 answers > "2" answers → valid="true"
+]]></system-out>
+</testcase>
+<testcase name="optionCount(int, boolean)[1]" classname="livequiz.common.QuizValidationTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.common.QuizValidationTest]/[test-template:optionCount(int, boolean)]/[test-template-invocation:#1]
+display-name: JUnit Jupiter > QuizValidationTest > TC-V02 a question needs 2 to 4 answers > "1" answers → valid="false"
+]]></system-out>
+</testcase>
+<testcase name="clientCrashDetected()" classname="livequiz.net.NetworkIntegrationTest" time="0.015">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.net.NetworkIntegrationTest]/[method:clientCrashDetected()]
+display-name: JUnit Jupiter > NetworkIntegrationTest > TC-N04 client down → server knows: a crashed player shows as offline to the host
+]]></system-out>
+</testcase>
+<testcase name="malformed(String)[10]" classname="livequiz.common.JsonTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.common.JsonTest]/[test-template:malformed(java.lang.String)]/[test-template-invocation:#10]
+display-name: JUnit Jupiter > JsonTest > TC-J04 malformed JSON throws ProtocolException, never anything else > [10] "{\"a\":1,}"
+]]></system-out>
+</testcase>
+<testcase name="nonText()" classname="livequiz.client.ui.ThemeContrastTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.client.ui.ThemeContrastTest]/[method:nonText()]
+display-name: JUnit Jupiter > ThemeContrastTest > TC-A04 the accent is visible as a non-text element on light and dark backgrounds
+]]></system-out>
+</testcase>
+<testcase name="cannotStartEmpty()" classname="livequiz.server.GameRoomTest" time="0.002">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.GameRoomTest]/[method:cannotStartEmpty()]
+display-name: JUnit Jupiter > GameRoomTest > TC-R07 the host cannot start an empty room
+]]></system-out>
+</testcase>
+<testcase name="answerTiles(AnswerStyle)[2]" classname="livequiz.client.ui.ThemeContrastTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.client.ui.ThemeContrastTest]/[test-template:answerTiles(livequiz.client.ui.AnswerStyle)]/[test-template-invocation:#2]
+display-name: JUnit Jupiter > ThemeContrastTest > TC-A02 answer tile text passes AA on its tile colour > [2] BLUE_DIAMOND
+]]></system-out>
+</testcase>
+<testcase name="answerTiles(AnswerStyle)[1]" classname="livequiz.client.ui.ThemeContrastTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.client.ui.ThemeContrastTest]/[test-template:answerTiles(livequiz.client.ui.AnswerStyle)]/[test-template-invocation:#1]
+display-name: JUnit Jupiter > ThemeContrastTest > TC-A02 answer tile text passes AA on its tile colour > [1] RED_TRIANGLE
+]]></system-out>
+</testcase>
+<testcase name="malformed(String)[8]" classname="livequiz.common.JsonTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.common.JsonTest]/[test-template:malformed(java.lang.String)]/[test-template-invocation:#8]
+display-name: JUnit Jupiter > JsonTest > TC-J04 malformed JSON throws ProtocolException, never anything else > [8] "{} extra"
+]]></system-out>
+</testcase>
+<testcase name="answerTiles(AnswerStyle)[4]" classname="livequiz.client.ui.ThemeContrastTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.client.ui.ThemeContrastTest]/[test-template:answerTiles(livequiz.client.ui.AnswerStyle)]/[test-template-invocation:#4]
+display-name: JUnit Jupiter > ThemeContrastTest > TC-A02 answer tile text passes AA on its tile colour > [4] GREEN_SQUARE
+]]></system-out>
+</testcase>
+<testcase name="malformed(String)[9]" classname="livequiz.common.JsonTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.common.JsonTest]/[test-template:malformed(java.lang.String)]/[test-template-invocation:#9]
+display-name: JUnit Jupiter > JsonTest > TC-J04 malformed JSON throws ProtocolException, never anything else > [9] "01x"
+]]></system-out>
+</testcase>
+<testcase name="answerTiles(AnswerStyle)[3]" classname="livequiz.client.ui.ThemeContrastTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.client.ui.ThemeContrastTest]/[test-template:answerTiles(livequiz.client.ui.AnswerStyle)]/[test-template-invocation:#3]
+display-name: JUnit Jupiter > ThemeContrastTest > TC-A02 answer tile text passes AA on its tile colour > [3] YELLOW_CIRCLE
+]]></system-out>
+</testcase>
+<testcase name="malformed(String)[6]" classname="livequiz.common.JsonTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.common.JsonTest]/[test-template:malformed(java.lang.String)]/[test-template-invocation:#6]
+display-name: JUnit Jupiter > JsonTest > TC-J04 malformed JSON throws ProtocolException, never anything else > [6] "tru"
+]]></system-out>
+</testcase>
+<testcase name="malformed(String)[7]" classname="livequiz.common.JsonTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.common.JsonTest]/[test-template:malformed(java.lang.String)]/[test-template-invocation:#7]
+display-name: JUnit Jupiter > JsonTest > TC-J04 malformed JSON throws ProtocolException, never anything else > [7] "\"open"
+]]></system-out>
+</testcase>
+<testcase name="malformed(String)[4]" classname="livequiz.common.JsonTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.common.JsonTest]/[test-template:malformed(java.lang.String)]/[test-template-invocation:#4]
+display-name: JUnit Jupiter > JsonTest > TC-J04 malformed JSON throws ProtocolException, never anything else > [4] "[1,2"
+]]></system-out>
+</testcase>
+<testcase name="malformed(String)[5]" classname="livequiz.common.JsonTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.common.JsonTest]/[test-template:malformed(java.lang.String)]/[test-template-invocation:#5]
+display-name: JUnit Jupiter > JsonTest > TC-J04 malformed JSON throws ProtocolException, never anything else > [5] "{\"a\" 1}"
+]]></system-out>
+</testcase>
+<testcase name="malformed(String)[2]" classname="livequiz.common.JsonTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.common.JsonTest]/[test-template:malformed(java.lang.String)]/[test-template-invocation:#2]
+display-name: JUnit Jupiter > JsonTest > TC-J04 malformed JSON throws ProtocolException, never anything else > [2] "{"
+]]></system-out>
+</testcase>
+<testcase name="malformed(String)[3]" classname="livequiz.common.JsonTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.common.JsonTest]/[test-template:malformed(java.lang.String)]/[test-template-invocation:#3]
+display-name: JUnit Jupiter > JsonTest > TC-J04 malformed JSON throws ProtocolException, never anything else > [3] "{\"a\":}"
+]]></system-out>
+</testcase>
+<testcase name="recorderFailure()" classname="livequiz.server.GameRoomTest" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.GameRoomTest]/[method:recorderFailure()]
+display-name: JUnit Jupiter > GameRoomTest > TC-R22 a failing database does not spoil the podium
+]]></system-out>
+</testcase>
+<testcase name="malformed(String)[1]" classname="livequiz.common.JsonTest" time="0.003">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.common.JsonTest]/[test-template:malformed(java.lang.String)]/[test-template-invocation:#1]
+display-name: JUnit Jupiter > JsonTest > TC-J04 malformed JSON throws ProtocolException, never anything else > [1] ""
+]]></system-out>
+</testcase>
+<testcase name="streak(int, int)[7]" classname="livequiz.server.ScoringTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.ScoringTest]/[test-template:streak(int, int)]/[test-template-invocation:#7]
+display-name: JUnit Jupiter > ScoringTest > TC-S04 the streak bonus starts at 3 and is capped at 500 > streak "8" → +"500"
+]]></system-out>
+</testcase>
+<testcase name="wireFormat()" classname="livequiz.common.MessageTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.common.MessageTest]/[method:wireFormat()]
+display-name: JUnit Jupiter > MessageTest > TC-P02 the wire format starts with the type
+]]></system-out>
+</testcase>
+<testcase name="streak(int, int)[8]" classname="livequiz.server.ScoringTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.ScoringTest]/[test-template:streak(int, int)]/[test-template-invocation:#8]
+display-name: JUnit Jupiter > ScoringTest > TC-S04 the streak bonus starts at 3 and is capped at 500 > streak "100" → +"500"
+]]></system-out>
+</testcase>
+<testcase name="streak(int, int)[5]" classname="livequiz.server.ScoringTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.ScoringTest]/[test-template:streak(int, int)]/[test-template-invocation:#5]
+display-name: JUnit Jupiter > ScoringTest > TC-S04 the streak bonus starts at 3 and is capped at 500 > streak "4" → +"200"
+]]></system-out>
+</testcase>
+<testcase name="streak(int, int)[6]" classname="livequiz.server.ScoringTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.ScoringTest]/[test-template:streak(int, int)]/[test-template-invocation:#6]
+display-name: JUnit Jupiter > ScoringTest > TC-S04 the streak bonus starts at 3 and is capped at 500 > streak "7" → +"500"
+]]></system-out>
+</testcase>
+<testcase name="streak(int, int)[3]" classname="livequiz.server.ScoringTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.ScoringTest]/[test-template:streak(int, int)]/[test-template-invocation:#3]
+display-name: JUnit Jupiter > ScoringTest > TC-S04 the streak bonus starts at 3 and is capped at 500 > streak "2" → +"0"
+]]></system-out>
+</testcase>
+<testcase name="streak(int, int)[4]" classname="livequiz.server.ScoringTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.ScoringTest]/[test-template:streak(int, int)]/[test-template-invocation:#4]
+display-name: JUnit Jupiter > ScoringTest > TC-S04 the streak bonus starts at 3 and is capped at 500 > streak "3" → +"100"
+]]></system-out>
+</testcase>
+<testcase name="streak(int, int)[1]" classname="livequiz.server.ScoringTest" time="0.009">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.ScoringTest]/[test-template:streak(int, int)]/[test-template-invocation:#1]
+display-name: JUnit Jupiter > ScoringTest > TC-S04 the streak bonus starts at 3 and is capped at 500 > streak "0" → +"0"
+]]></system-out>
+</testcase>
+<testcase name="streak(int, int)[2]" classname="livequiz.server.ScoringTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.ScoringTest]/[test-template:streak(int, int)]/[test-template-invocation:#2]
+display-name: JUnit Jupiter > ScoringTest > TC-S04 the streak bonus starts at 3 and is capped at 500 > streak "1" → +"0"
+]]></system-out>
+</testcase>
+<testcase name="endEarly()" classname="livequiz.server.GameRoomTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.GameRoomTest]/[method:endEarly()]
+display-name: JUnit Jupiter > GameRoomTest > TC-R20 END in the middle of a game goes straight to the podium
+]]></system-out>
+</testcase>
+<testcase name="fullGameOverTcp()" classname="livequiz.net.NetworkIntegrationTest" time="3.03">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.net.NetworkIntegrationTest]/[method:fullGameOverTcp()]
+display-name: JUnit Jupiter > NetworkIntegrationTest > TC-N01 a whole game over TCP: create, join, start, answer, reveal, podium, saved in history
+]]></system-out>
+</testcase>
+<testcase name="roundTrip()" classname="livequiz.common.MessageTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.common.MessageTest]/[method:roundTrip()]
+display-name: JUnit Jupiter > MessageTest > TC-P01 a message is written as one line and read back the same
+]]></system-out>
+</testcase>
+<testcase name="formula()" classname="livequiz.client.ui.ThemeContrastTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.client.ui.ThemeContrastTest]/[method:formula()]
+display-name: JUnit Jupiter > ThemeContrastTest > TC-A01 the contrast formula gives 21:1 for black on white and 1:1 for equal colours
+]]></system-out>
+</testcase>
+<testcase name="hostRejoinResumes()" classname="livequiz.server.GameRoomTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.GameRoomTest]/[method:hostRejoinResumes()]
+display-name: JUnit Jupiter > GameRoomTest > TC-R29 the host comes back: the game resumes with the time that was left
+]]></system-out>
+</testcase>
+<testcase name="dropEndsQuestion()" classname="livequiz.server.GameRoomTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.GameRoomTest]/[method:dropEndsQuestion()]
+display-name: JUnit Jupiter > GameRoomTest > TC-R27 if the last player still answering drops, the question ends
+]]></system-out>
+</testcase>
+<testcase name="recordAndExport()" classname="livequiz.db.DatabaseTest" time="0.013">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.db.DatabaseTest]/[method:recordAndExport()]
+display-name: JUnit Jupiter > DatabaseTest > TC-D05 a finished game is listed in history and exported as CSV
+]]></system-out>
+</testcase>
+<testcase name="chat()" classname="livequiz.server.GameRoomTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.GameRoomTest]/[method:chat()]
+display-name: JUnit Jupiter > GameRoomTest > TC-R23 chat reaches everyone, trimmed to 200 characters
+]]></system-out>
+</testcase>
+<testcase name="hostSeesAnswerCount()" classname="livequiz.server.GameRoomTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.GameRoomTest]/[method:hostSeesAnswerCount()]
+display-name: JUnit Jupiter > GameRoomTest > TC-R15 the host sees how many have answered
+]]></system-out>
+</testcase>
+<testcase name="correctIndex(int, boolean)[1]" classname="livequiz.common.QuizValidationTest" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.common.QuizValidationTest]/[test-template:correctIndex(int, boolean)]/[test-template-invocation:#1]
+display-name: JUnit Jupiter > QuizValidationTest > TC-V04 the correct answer must be one of the answers > correct="-1" → valid="false"
+]]></system-out>
+</testcase>
+<testcase name="correctIndex(int, boolean)[2]" classname="livequiz.common.QuizValidationTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.common.QuizValidationTest]/[test-template:correctIndex(int, boolean)]/[test-template-invocation:#2]
+display-name: JUnit Jupiter > QuizValidationTest > TC-V04 the correct answer must be one of the answers > correct="0" → valid="true"
+]]></system-out>
+</testcase>
+<testcase name="correctIndex(int, boolean)[3]" classname="livequiz.common.QuizValidationTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.common.QuizValidationTest]/[test-template:correctIndex(int, boolean)]/[test-template-invocation:#3]
+display-name: JUnit Jupiter > QuizValidationTest > TC-V04 the correct answer must be one of the answers > correct="3" → valid="true"
+]]></system-out>
+</testcase>
+<testcase name="correctIndex(int, boolean)[4]" classname="livequiz.common.QuizValidationTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.common.QuizValidationTest]/[test-template:correctIndex(int, boolean)]/[test-template-invocation:#4]
+display-name: JUnit Jupiter > QuizValidationTest > TC-V04 the correct answer must be one of the answers > correct="4" → valid="false"
+]]></system-out>
+</testcase>
+<testcase name="basePointsCorrect(long, long, int)[1]" classname="livequiz.server.ScoringTest" time="0.002">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.ScoringTest]/[test-template:basePointsCorrect(long, long, int)]/[test-template-invocation:#1]
+display-name: JUnit Jupiter > ScoringTest > TC-S01 base points fall from 1000 to 500 over the time limit > correct after "0" ms of "20000" ms = "1000"
+]]></system-out>
+</testcase>
+<testcase name="seeded()" classname="livequiz.db.DatabaseTest" time="0.007">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.db.DatabaseTest]/[method:seeded()]
+display-name: JUnit Jupiter > DatabaseTest > TC-D01 a new database has the two sample quizzes
+]]></system-out>
+</testcase>
+<testcase name="fullGame()" classname="livequiz.server.GameRoomTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.GameRoomTest]/[method:fullGame()]
+display-name: JUnit Jupiter > GameRoomTest > TC-R17 a full game ends on the podium and the result is saved
+]]></system-out>
+</testcase>
+<testcase name="scoring()" classname="livequiz.server.GameRoomTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.GameRoomTest]/[method:scoring()]
+display-name: JUnit Jupiter > GameRoomTest > TC-R10 an instant correct answer scores 1000; a wrong one scores 0
+]]></system-out>
+</testcase>
+<testcase name="serverDownDetected()" classname="livequiz.net.NetworkIntegrationTest" time="1.013">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.net.NetworkIntegrationTest]/[method:serverDownDetected()]
+display-name: JUnit Jupiter > NetworkIntegrationTest > TC-N06 server down → client knows: the client reports RECONNECTING, then reconnects
+]]></system-out>
+</testcase>
+<testcase name="longestNameAccepted()" classname="livequiz.server.GameRoomTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.GameRoomTest]/[method:longestNameAccepted()]
+display-name: JUnit Jupiter > GameRoomTest > TC-R04 a 16-character name is the longest allowed (boundary)
+]]></system-out>
+</testcase>
+<testcase name="manyConcurrentClients()" classname="livequiz.net.NetworkIntegrationTest" time="0.245">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.net.NetworkIntegrationTest]/[method:manyConcurrentClients()]
+display-name: JUnit Jupiter > NetworkIntegrationTest > TC-N09 30 clients connect and join at the same time over real sockets
+]]></system-out>
+</testcase>
+<testcase name="behindBy()" classname="livequiz.server.GameRoomTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.GameRoomTest]/[method:behindBy()]
+display-name: JUnit Jupiter > GameRoomTest > TC-R18 the leaderboard tells a player who is ahead and by how much
+]]></system-out>
+</testcase>
+<testcase name="timeLimit(int, boolean)[1]" classname="livequiz.common.QuizValidationTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.common.QuizValidationTest]/[test-template:timeLimit(int, boolean)]/[test-template-invocation:#1]
+display-name: JUnit Jupiter > QuizValidationTest > TC-V03 the time limit is 5 to 120 seconds > "4" s → valid="false"
+]]></system-out>
+</testcase>
+<testcase name="timeLimit(int, boolean)[2]" classname="livequiz.common.QuizValidationTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.common.QuizValidationTest]/[test-template:timeLimit(int, boolean)]/[test-template-invocation:#2]
+display-name: JUnit Jupiter > QuizValidationTest > TC-V03 the time limit is 5 to 120 seconds > "5" s → valid="true"
+]]></system-out>
+</testcase>
+<testcase name="timeLimit(int, boolean)[3]" classname="livequiz.common.QuizValidationTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.common.QuizValidationTest]/[test-template:timeLimit(int, boolean)]/[test-template-invocation:#3]
+display-name: JUnit Jupiter > QuizValidationTest > TC-V03 the time limit is 5 to 120 seconds > "120" s → valid="true"
+]]></system-out>
+</testcase>
+<testcase name="timeLimit(int, boolean)[4]" classname="livequiz.common.QuizValidationTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.common.QuizValidationTest]/[test-template:timeLimit(int, boolean)]/[test-template-invocation:#4]
+display-name: JUnit Jupiter > QuizValidationTest > TC-V03 the time limit is 5 to 120 seconds > "121" s → valid="false"
+]]></system-out>
+</testcase>
+<testcase name="basePointsCorrect(long, long, int)[3]" classname="livequiz.server.ScoringTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.ScoringTest]/[test-template:basePointsCorrect(long, long, int)]/[test-template-invocation:#3]
+display-name: JUnit Jupiter > ScoringTest > TC-S01 base points fall from 1000 to 500 over the time limit > correct after "10000" ms of "20000" ms = "750"
+]]></system-out>
+</testcase>
+<testcase name="basePointsCorrect(long, long, int)[2]" classname="livequiz.server.ScoringTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.ScoringTest]/[test-template:basePointsCorrect(long, long, int)]/[test-template-invocation:#2]
+display-name: JUnit Jupiter > ScoringTest > TC-S01 base points fall from 1000 to 500 over the time limit > correct after "1" ms of "20000" ms = "1000"
+]]></system-out>
+</testcase>
+<testcase name="basePointsCorrect(long, long, int)[5]" classname="livequiz.server.ScoringTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.ScoringTest]/[test-template:basePointsCorrect(long, long, int)]/[test-template-invocation:#5]
+display-name: JUnit Jupiter > ScoringTest > TC-S01 base points fall from 1000 to 500 over the time limit > correct after "20000" ms of "20000" ms = "500"
+]]></system-out>
+</testcase>
+<testcase name="basePointsCorrect(long, long, int)[4]" classname="livequiz.server.ScoringTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.ScoringTest]/[test-template:basePointsCorrect(long, long, int)]/[test-template-invocation:#4]
+display-name: JUnit Jupiter > ScoringTest > TC-S01 base points fall from 1000 to 500 over the time limit > correct after "19999" ms of "20000" ms = "500"
+]]></system-out>
+</testcase>
+<testcase name="basePointsCorrect(long, long, int)[7]" classname="livequiz.server.ScoringTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.ScoringTest]/[test-template:basePointsCorrect(long, long, int)]/[test-template-invocation:#7]
+display-name: JUnit Jupiter > ScoringTest > TC-S01 base points fall from 1000 to 500 over the time limit > correct after "-50" ms of "20000" ms = "1000"
+]]></system-out>
+</testcase>
+<testcase name="delete()" classname="livequiz.db.DatabaseTest" time="0.009">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.db.DatabaseTest]/[method:delete()]
+display-name: JUnit Jupiter > DatabaseTest > TC-D04 delete removes the quiz; deleting twice returns false
+]]></system-out>
+</testcase>
+<testcase name="basePointsCorrect(long, long, int)[6]" classname="livequiz.server.ScoringTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:livequiz.server.ScoringTest]/[test-template:basePointsCorrect(long, long, int)]/[test-template-invocation:#6]
+display-name: JUnit Jupiter > ScoringTest > TC-S01 base points fall from 1000 to 500 over the time limit > correct after "25000" ms of "20000" ms = "500"
+]]></system-out>
+</testcase>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]
+display-name: JUnit Jupiter
+]]></system-out>
+</testsuite>

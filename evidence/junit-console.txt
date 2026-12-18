@@ -1,0 +1,364 @@
+[room 1234] could not save the result: disk full
+05:04:30.716 [server] listening on TCP port 41877
+05:04:30.723 [client-1] connected from /127.0.0.1:48200
+05:04:30.729 [client-1] hello as HOST (client test)
+05:04:30.733 [client-1] saved quiz 3 'Net test'
+05:04:30.735 [client-1] opened room 6001 for 'Net test'
+05:04:30.737 [client-2] connected from /127.0.0.1:48212
+05:04:30.752 [client-3] connected from /127.0.0.1:48226
+05:04:30.752 [client-2] hello as PLAYER (client test)
+05:04:30.752 [client-3] hello as PLAYER (client test)
+05:04:30.753 [client-2] 'bot0' joined room 6001
+05:04:30.757 [client-4] connected from /127.0.0.1:48236
+05:04:30.758 [client-3] 'bot1' joined room 6001
+05:04:30.760 [client-5] connected from /127.0.0.1:48240
+05:04:30.760 [client-4] hello as PLAYER (client test)
+05:04:30.761 [client-5] hello as PLAYER (client test)
+05:04:30.762 [client-4] 'bot2' joined room 6001
+05:04:30.763 [client-6] connected from /127.0.0.1:48242
+05:04:30.764 [client-5] 'bot3' joined room 6001
+05:04:30.767 [client-7] connected from /127.0.0.1:48258
+05:04:30.767 [client-6] hello as PLAYER (client test)
+05:04:30.767 [client-8] connected from /127.0.0.1:48280
+05:04:30.767 [client-7] hello as PLAYER (client test)
+05:04:30.771 [client-6] 'bot4' joined room 6001
+05:04:30.772 [client-7] 'bot5' joined room 6001
+05:04:30.774 [client-9] connected from /127.0.0.1:48282
+05:04:30.774 [client-8] hello as PLAYER (client test)
+05:04:30.775 [client-10] connected from /127.0.0.1:48290
+05:04:30.775 [client-9] hello as PLAYER (client test)
+05:04:30.775 [client-11] connected from /127.0.0.1:48304
+05:04:30.775 [client-8] 'bot6' joined room 6001
+05:04:30.777 [client-10] hello as PLAYER (client test)
+05:04:30.779 [client-9] 'bot7' joined room 6001
+05:04:30.779 [client-11] hello as PLAYER (client test)
+05:04:30.781 [client-10] 'bot8' joined room 6001
+05:04:30.781 [client-12] connected from /127.0.0.1:48314
+05:04:30.782 [client-13] connected from /127.0.0.1:48326
+05:04:30.783 [client-12] hello as PLAYER (client test)
+05:04:30.783 [client-13] hello as PLAYER (client test)
+05:04:30.785 [client-12] 'bot10' joined room 6001
+05:04:30.786 [client-14] connected from /127.0.0.1:48332
+05:04:30.787 [client-14] hello as PLAYER (client test)
+05:04:30.787 [client-15] connected from /127.0.0.1:48348
+05:04:30.788 [client-16] connected from /127.0.0.1:48364
+05:04:30.788 [client-11] 'bot9' joined room 6001
+05:04:30.792 [client-15] hello as PLAYER (client test)
+05:04:30.792 [client-17] connected from /127.0.0.1:48378
+05:04:30.792 [client-16] hello as PLAYER (client test)
+05:04:30.793 [client-17] hello as PLAYER (client test)
+05:04:30.793 [client-18] connected from /127.0.0.1:48390
+05:04:30.797 [client-13] 'bot11' joined room 6001
+05:04:30.799 [client-16] 'bot14' joined room 6001
+05:04:30.801 [client-18] hello as PLAYER (client test)
+05:04:30.801 [client-17] 'bot15' joined room 6001
+05:04:30.810 [client-15] 'bot13' joined room 6001
+05:04:30.814 [client-14] 'bot12' joined room 6001
+05:04:30.816 [client-19] connected from /127.0.0.1:48398
+05:04:30.820 [client-18] 'bot16' joined room 6001
+05:04:30.821 [client-19] hello as PLAYER (client test)
+05:04:30.823 [client-20] connected from /127.0.0.1:48408
+05:04:30.824 [client-20] hello as PLAYER (client test)
+05:04:30.824 [client-21] connected from /127.0.0.1:48416
+05:04:30.826 [client-19] 'bot17' joined room 6001
+05:04:30.827 [client-22] connected from /127.0.0.1:48426
+05:04:30.827 [client-21] hello as PLAYER (client test)
+05:04:30.827 [client-23] connected from /127.0.0.1:48434
+05:04:30.828 [client-22] hello as PLAYER (client test)
+05:04:30.828 [client-23] hello as PLAYER (client test)
+05:04:30.828 [client-24] connected from /127.0.0.1:48440
+05:04:30.829 [client-24] hello as PLAYER (client test)
+05:04:30.832 [client-25] connected from /127.0.0.1:48442
+05:04:30.832 [client-20] 'bot18' joined room 6001
+05:04:30.833 [client-23] 'bot21' joined room 6001
+05:04:30.838 [client-26] connected from /127.0.0.1:48456
+05:04:30.838 [client-25] hello as PLAYER (client test)
+05:04:30.839 [client-21] 'bot20' joined room 6001
+05:04:30.839 [client-27] connected from /127.0.0.1:48458
+05:04:30.839 [client-28] connected from /127.0.0.1:48472
+05:04:30.840 [client-29] connected from /127.0.0.1:48480
+05:04:30.840 [client-26] hello as PLAYER (client test)
+05:04:30.844 [client-25] 'bot23' joined room 6001
+05:04:30.844 [client-27] hello as PLAYER (client test)
+05:04:30.844 [client-28] hello as PLAYER (client test)
+05:04:30.848 [client-29] hello as PLAYER (client test)
+05:04:30.856 [client-22] 'bot19' joined room 6001
+05:04:30.858 [client-24] 'bot22' joined room 6001
+05:04:30.864 [client-30] connected from /127.0.0.1:48496
+05:04:30.865 [client-26] 'bot24' joined room 6001
+05:04:30.870 [client-30] hello as PLAYER (client test)
+05:04:30.870 [client-31] connected from /127.0.0.1:48502
+05:04:30.870 [client-31] hello as PLAYER (client test)
+05:04:30.883 [client-28] 'bot26' joined room 6001
+05:04:30.886 [client-27] 'bot25' joined room 6001
+05:04:30.898 [client-30] 'bot27' joined room 6001
+05:04:30.900 [client-29] 'bot28' joined room 6001
+05:04:30.927 [client-31] 'bot29' joined room 6001
+05:04:30.932 [client-31] disconnected: Connection closed by peer
+05:04:30.933 [client-15] disconnected: Server shutting down
+05:04:30.933 [client-9] disconnected: Could not send: Broken pipe
+05:04:30.934 [client-19] disconnected: Could not send: Broken pipe
+05:04:30.934 [client-26] disconnected: Could not send: Broken pipe
+05:04:30.934 [client-17] disconnected: Could not send: Broken pipe
+05:04:30.934 [client-10] disconnected: Could not send: Broken pipe
+05:04:30.934 [client-22] disconnected: Could not send: Broken pipe
+05:04:30.935 [client-2] disconnected: Could not send: Broken pipe
+05:04:30.935 [client-7] disconnected: Could not send: Broken pipe
+05:04:30.935 [client-29] disconnected: Could not send: Broken pipe
+05:04:30.935 [client-13] disconnected: Could not send: Broken pipe
+05:04:30.936 [client-12] disconnected: Could not send: Broken pipe
+05:04:30.933 [client-16] disconnected: Could not send: Broken pipe
+05:04:30.937 [client-1] disconnected: Connection closed by peer
+05:04:30.937 [client-28] disconnected: Could not send: Broken pipe
+05:04:30.937 [client-24] disconnected: Could not send: Broken pipe
+05:04:30.938 [client-20] disconnected: Connection closed by peer
+05:04:30.938 [client-5] disconnected: Connection closed by peer
+05:04:30.938 [client-4] disconnected: Could not send: Broken pipe
+05:04:30.938 [client-14] disconnected: Could not send: Broken pipe
+05:04:30.938 [client-21] disconnected: Connection closed by peer
+05:04:30.938 [client-6] disconnected: Connection closed by peer
+05:04:30.938 [client-18] disconnected: Could not send: Broken pipe
+05:04:30.938 [client-27] disconnected: Connection closed by peer
+05:04:30.938 [client-8] disconnected: Could not send: Broken pipe
+05:04:30.939 [client-3] disconnected: Server shutting down
+05:04:30.939 [client-25] disconnected: Server shutting down
+05:04:30.938 [client-11] disconnected: Could not send: Broken pipe
+05:04:30.940 [client-30] disconnected: Connection closed by peer
+05:04:30.941 [client-23] disconnected: Could not send: Broken pipe
+05:04:30.949 [server] stopped
+05:04:30.960 [server] listening on TCP port 34211
+05:04:30.961 [client-1] connected from /127.0.0.1:53416
+05:04:30.962 [client-1] hello as PLAYER (client test)
+05:04:30.963 [client-1] disconnected: Connection closed by peer
+05:04:30.964 [server] stopped
+05:04:30.973 [server] listening on TCP port 41567
+05:04:30.976 [server] stopped
+05:04:30.985 [server] listening on TCP port 36515
+05:04:30.985 [client-1] connected from /127.0.0.1:43684
+05:04:30.986 [client-2] connected from /127.0.0.1:43688
+05:04:30.986 [client-1] WARN bad line: Unexpected end of JSON at position 20
+05:04:30.987 [client-1] disconnected: Connection closed by peer
+05:04:30.987 [client-2] hello as PLAYER (client test)
+05:04:30.988 [client-2] disconnected: Connection closed by peer
+05:04:30.989 [server] stopped
+05:04:30.995 [server] listening on TCP port 37639
+05:04:30.996 [client-1] connected from /127.0.0.1:39084
+05:04:30.996 [client-1] hello as HOST (client test)
+05:04:30.997 [client-1] saved quiz 3 'Net test'
+05:04:30.998 [client-1] opened room 2682 for 'Net test'
+05:04:30.999 [client-2] connected from /127.0.0.1:39098
+05:04:31.001 [client-2] hello as PLAYER (client test)
+05:04:31.001 [client-2] 'Ana' joined room 2682
+05:04:31.002 [client-2] disconnected: Connection lost: Connection reset
+05:04:31.003 [client-1] disconnected: Server shutting down
+05:04:31.004 [server] stopped
+05:04:31.011 [server] listening on TCP port 45569
+05:04:31.012 [client-1] connected from /127.0.0.1:57496
+05:04:31.016 [client-1] hello as HOST (client test)
+05:04:31.017 [client-2] connected from /127.0.0.1:57502
+05:04:31.018 [client-2] hello as PLAYER (client test)
+05:04:31.019 [client-1] saved quiz 3 'Net test'
+05:04:31.021 [client-1] opened room 2928 for 'Net test'
+05:04:31.021 [client-2] 'Ana' joined room 2928
+05:04:34.028 [client-2] disconnected: Connection closed by peer
+05:04:34.029 [client-1] disconnected: Connection closed by peer
+05:04:34.030 [server] stopped
+05:04:34.041 [server] listening on TCP port 43999
+05:04:34.042 [client-1] connected from /127.0.0.1:60754
+05:04:49.058 [client-1] disconnected: No response for 15 seconds
+05:04:49.070 [server] stopped
+05:04:49.081 [server] listening on TCP port 46081
+05:04:49.082 [client-1] connected from /127.0.0.1:54840
+05:04:49.083 [client-1] hello as HOST (client test)
+05:04:49.084 [client-1] saved quiz 3 'Net test'
+05:04:49.085 [client-1] opened room 1253 for 'Net test'
+05:04:49.087 [client-2] connected from /127.0.0.1:54842
+05:04:49.088 [client-2] hello as PLAYER (client 1.0)
+05:04:49.088 [client-2] 'Ana' joined room 1253
+05:04:52.091 [client-2] disconnected: simulated network drop
+05:04:53.095 [client-3] connected from /127.0.0.1:39346
+05:04:53.096 [client-3] hello as PLAYER (client 1.0)
+05:04:53.096 [client-3] rejoined room 1253 as PLAYER
+05:04:53.097 [client-3] disconnected: Client left
+05:04:53.099 [client-1] disconnected: Server shutting down
+05:04:53.099 [server] stopped
+05:04:53.107 [server] listening on TCP port 45129
+05:04:53.107 [client-1] connected from /127.0.0.1:55198
+05:04:53.108 [client-1] hello as PLAYER (client test)
+05:04:53.109 [client-1] WARN bad line: Expected true at position 0
+05:04:53.109 [client-1] disconnected: Connection closed by peer
+05:04:53.109 [server] stopped
+05:04:53.116 [server] listening on TCP port 40629
+05:04:53.117 [client-1] connected from /127.0.0.1:49870
+05:04:53.118 [client-1] disconnected: Server shutting down
+05:04:53.118 [server] stopped
+05:04:53.118 [server] listening on TCP port 40629
+05:04:54.119 [client-1] connected from /127.0.0.1:49886
+05:04:54.120 [client-1] hello as PLAYER (client 1.0)
+05:04:54.120 [client-1] disconnected: Server shutting down
+05:04:54.120 [server] stopped
+╷
+├─ JUnit Platform Suite ✔
+├─ JUnit Jupiter ✔
+│  ├─ ScoringTest ✔
+│  │  ├─ TC-S02 a wrong answer scores nothing however fast ✔
+│  │  ├─ TC-S04 the streak bonus starts at 3 and is capped at 500 ✔
+│  │  │  ├─ streak "0" → +"0" ✔
+│  │  │  ├─ streak "1" → +"0" ✔
+│  │  │  ├─ streak "2" → +"0" ✔
+│  │  │  ├─ streak "3" → +"100" ✔
+│  │  │  ├─ streak "4" → +"200" ✔
+│  │  │  ├─ streak "7" → +"500" ✔
+│  │  │  ├─ streak "8" → +"500" ✔
+│  │  │  └─ streak "100" → +"500" ✔
+│  │  ├─ TC-S03 a zero time limit cannot divide by zero ✔
+│  │  └─ TC-S01 base points fall from 1000 to 500 over the time limit ✔
+│  │     ├─ correct after "0" ms of "20000" ms = "1000" ✔
+│  │     ├─ correct after "1" ms of "20000" ms = "1000" ✔
+│  │     ├─ correct after "10000" ms of "20000" ms = "750" ✔
+│  │     ├─ correct after "19999" ms of "20000" ms = "500" ✔
+│  │     ├─ correct after "20000" ms of "20000" ms = "500" ✔
+│  │     ├─ correct after "25000" ms of "20000" ms = "500" ✔
+│  │     └─ correct after "-50" ms of "20000" ms = "1000" ✔
+│  ├─ JsonTest ✔
+│  │  ├─ TC-J04 malformed JSON throws ProtocolException, never anything else ✔
+│  │  │  ├─ [1] "" ✔
+│  │  │  ├─ [2] "{" ✔
+│  │  │  ├─ [3] "{\"a\":}" ✔
+│  │  │  ├─ [4] "[1,2" ✔
+│  │  │  ├─ [5] "{\"a\" 1}" ✔
+│  │  │  ├─ [6] "tru" ✔
+│  │  │  ├─ [7] "\"open" ✔
+│  │  │  ├─ [8] "{} extra" ✔
+│  │  │  ├─ [9] "01x" ✔
+│  │  │  └─ [10] "{\"a\":1,}" ✔
+│  │  ├─ TC-J02 quotes, backslashes, newlines, emoji and non-Latin text are escaped safel... ✔
+│  │  ├─ TC-J01 objects, lists, numbers, booleans and null survive a round trip ✔
+│  │  ├─ TC-J05 deeply nested input is refused instead of overflowing the stack ✔
+│  │  └─ TC-J03 \u escapes and surrogate pairs are decoded ✔
+│  ├─ DatabaseTest ✔
+│  │  ├─ TC-D06 exporting a game that does not exist raises DataAccessException ✔
+│  │  ├─ TC-D04 delete removes the quiz; deleting twice returns false ✔
+│  │  ├─ TC-D07 data survives closing and reopening the file ✔
+│  │  ├─ TC-D01 a new database has the two sample quizzes ✔
+│  │  ├─ TC-D03 saving again with the same id updates instead of copying ✔
+│  │  ├─ TC-D05 a finished game is listed in history and exported as CSV ✔
+│  │  └─ TC-D02 save gives an id; find returns the same quiz ✔
+│  ├─ RoomManagerConcurrencyTest ✔
+│  │  ├─ TC-M01 60 players joining at once all get in, with unique ids ✔
+│  │  │  ├─ repetition 1 of 5 ✔
+│  │  │  ├─ repetition 2 of 5 ✔
+│  │  │  ├─ repetition 3 of 5 ✔
+│  │  │  ├─ repetition 4 of 5 ✔
+│  │  │  └─ repetition 5 of 5 ✔
+│  │  ├─ TC-M02 32 threads racing for the same name: exactly one wins ✔
+│  │  │  ├─ repetition 1 of 5 ✔
+│  │  │  ├─ repetition 2 of 5 ✔
+│  │  │  ├─ repetition 3 of 5 ✔
+│  │  │  ├─ repetition 4 of 5 ✔
+│  │  │  └─ repetition 5 of 5 ✔
+│  │  ├─ TC-M03 players answering at the same moment are all counted once ✔
+│  │  │  ├─ repetition 1 of 5 ✔
+│  │  │  ├─ repetition 2 of 5 ✔
+│  │  │  ├─ repetition 3 of 5 ✔
+│  │  │  ├─ repetition 4 of 5 ✔
+│  │  │  └─ repetition 5 of 5 ✔
+│  │  └─ TC-M04 100 rooms opened at once all get different PINs ✔
+│  ├─ GameRoomTest ✔
+│  │  ├─ TC-R21 END in the lobby closes the room and tells the players ✔
+│  │  ├─ TC-R31 a host who never comes back ends the game after 60 s ✔
+│  │  ├─ TC-R09 start shows a countdown, then the question after 3 s ✔
+│  │  ├─ TC-R07 the host cannot start an empty room ✔
+│  │  ├─ TC-R03 names that are empty, too long or have symbols are refused ✔
+│  │  ├─ TC-R24 only the allowed reactions are passed on ✔
+│  │  ├─ TC-R28 when the host drops the game pauses and the timer freezes ✔
+│  │  ├─ TC-R30 paused time does not lower a player's points ✔
+│  │  ├─ TC-R01 a player can join in the lobby and receives a token ✔
+│  │  ├─ TC-R12 the second answer to the same question is ignored ✔
+│  │  ├─ TC-R25 a player who drops can rejoin with their token and keeps their score ✔
+│  │  ├─ TC-R06 the room refuses the 61st player ✔
+│  │  ├─ TC-R23 chat reaches everyone, trimmed to 200 characters ✔
+│  │  ├─ TC-R13 an answer after time is up is refused with TOO_LATE ✔
+│  │  ├─ TC-R33 a stale timer from an earlier phase does nothing ✔
+│  │  ├─ TC-R05 nobody can join once the game has started ✔
+│  │  ├─ TC-R02 a duplicate name is refused, ignoring case ✔
+│  │  ├─ TC-R19 equal scores rank the faster player first ✔
+│  │  ├─ TC-R04 a 16-character name is the longest allowed (boundary) ✔
+│  │  ├─ TC-R27 if the last player still answering drops, the question ends ✔
+│  │  ├─ TC-R08 only the host can start the game ✔
+│  │  ├─ TC-R17 a full game ends on the podium and the result is saved ✔
+│  │  ├─ TC-R22 a failing database does not spoil the podium ✔
+│  │  ├─ TC-R15 the host sees how many have answered ✔
+│  │  ├─ TC-R18 the leaderboard tells a player who is ahead and by how much ✔
+│  │  ├─ TC-R32 a host who leaves the lobby for good closes the room ✔
+│  │  ├─ TC-R29 the host comes back: the game resumes with the time that was left ✔
+│  │  ├─ TC-R20 END in the middle of a game goes straight to the podium ✔
+│  │  ├─ TC-R16 the reveal counts each answer ✔
+│  │  ├─ TC-R11 answering half way through earns 750 ✔
+│  │  ├─ TC-R10 an instant correct answer scores 1000; a wrong one scores 0 ✔
+│  │  ├─ TC-R14 an answer index that does not exist is refused ✔
+│  │  └─ TC-R26 an unknown token is refused ✔
+│  ├─ NetworkIntegrationTest ✔
+│  │  ├─ TC-N09 30 clients connect and join at the same time over real sockets ✔
+│  │  ├─ TC-N03 a wrong PIN and a player trying host commands get clear errors ✔
+│  │  ├─ TC-N07 no server at that address: connect fails with an IOException, not a hang ✔
+│  │  ├─ TC-N10 the server keeps working after a client disappears mid-message ✔
+│  │  ├─ TC-N04 client down → server knows: a crashed player shows as offline to the host ✔
+│  │  ├─ TC-N01 a whole game over TCP: create, join, start, answer, reveal, podium, saved... ✔
+│  │  ├─ TC-N05 client down → server knows: a silent client is dropped after the 15 s tim... 15040 ms ✔
+│  │  ├─ TC-N08 a player whose connection drops mid-game is put back in automatically ✔
+│  │  ├─ TC-N02 a garbage line gets an ERROR and the connection stays usable ✔
+│  │  └─ TC-N06 server down → client knows: the client reports RECONNECTING, then reconne... ✔
+│  ├─ MessageTest ✔
+│  │  ├─ TC-P05 a line over 256 KiB is refused before it is parsed ✔
+│  │  ├─ TC-P02 the wire format starts with the type ✔
+│  │  ├─ TC-P01 a message is written as one line and read back the same ✔
+│  │  ├─ TC-P03 missing or wrongly typed fields fall back to the default ✔
+│  │  └─ TC-P04 bad envelopes are refused with ProtocolException ✔
+│  ├─ ThemeContrastTest ✔
+│  │  ├─ TC-A03 body, muted, link and status text pass AA on their backgrounds ✔
+│  │  ├─ TC-A01 the contrast formula gives 21:1 for black on white and 1:1 for equal colo... ✔
+│  │  ├─ TC-A02 answer tile text passes AA on its tile colour ✔
+│  │  │  ├─ [1] RED_TRIANGLE ✔
+│  │  │  ├─ [2] BLUE_DIAMOND ✔
+│  │  │  ├─ [3] YELLOW_CIRCLE ✔
+│  │  │  └─ [4] GREEN_SQUARE ✔
+│  │  ├─ TC-A05 touch targets are at least 44 px ✔
+│  │  └─ TC-A04 the accent is visible as a non-text element on light and dark backgrounds ✔
+│  └─ QuizValidationTest ✔
+│     ├─ TC-V01 a normal question is valid ✔
+│     ├─ TC-V04 the correct answer must be one of the answers ✔
+│     │  ├─ correct="-1" → valid="false" ✔
+│     │  ├─ correct="0" → valid="true" ✔
+│     │  ├─ correct="3" → valid="true" ✔
+│     │  └─ correct="4" → valid="false" ✔
+│     ├─ TC-V02 a question needs 2 to 4 answers ✔
+│     │  ├─ "1" answers → valid="false" ✔
+│     │  ├─ "2" answers → valid="true" ✔
+│     │  ├─ "4" answers → valid="true" ✔
+│     │  └─ "5" answers → valid="false" ✔
+│     ├─ TC-V03 the time limit is 5 to 120 seconds ✔
+│     │  ├─ "4" s → valid="false" ✔
+│     │  ├─ "5" s → valid="true" ✔
+│     │  ├─ "120" s → valid="true" ✔
+│     │  └─ "121" s → valid="false" ✔
+│     ├─ TC-V08 a quiz survives the trip to a map and back ✔
+│     ├─ TC-V06 an empty answer is named in the message ✔
+│     ├─ TC-V05 question text: empty and 201 characters fail, 200 passes ✔
+│     └─ TC-V07 a quiz needs a title and 1 to 50 questions; problems name the question ✔
+└─ JUnit Vintage ✔
+
+Test run finished after 24308 ms
+[        22 containers found      ]
+[         0 containers skipped    ]
+[        22 containers started    ]
+[         0 containers aborted    ]
+[        22 containers successful ]
+[         0 containers failed     ]
+[       127 tests found           ]
+[         0 tests skipped         ]
+[       127 tests started         ]
+[         0 tests aborted         ]
+[       127 tests successful      ]
+[         0 tests failed          ]
+
