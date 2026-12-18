@@ -8,3 +8,4 @@ data/
 *.db-shm
 Report/_build/
 __pycache__/
+out-test/

@@ -45,6 +45,8 @@ public final class Theme {
     public static final Color ACCENT = new Color(0xD63A1E);
     public static final Color ACCENT_HOVER = new Color(0xB52E15);
     public static final Color ON_ACCENT = Color.WHITE;
+    /** The accent when it is used for text on the background: darker, so small text passes 4.5:1. */
+    public static final Color ACCENT_TEXT = new Color(0xB52E15);
     /** A soft tint of the accent for highlights (your own row on the leaderboard). */
     public static final Color ACCENT_SOFT = new Color(0xFFE7E1);
 
