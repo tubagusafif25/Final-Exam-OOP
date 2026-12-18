@@ -9,3 +9,11 @@ data/
 Report/_build/
 __pycache__/
 out-test/
+
+# Submission files (kept out of the repo)
+Report/
+Declaration.pdf
+Declaration.PDF
+Report.PDF
+*.ZIP
+*.zip
