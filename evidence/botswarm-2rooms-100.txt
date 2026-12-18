@@ -1,0 +1,74 @@
+# Two rooms in parallel on one server (100 clients). Room A: quiz 1 (8 questions)
+Bot host opened room 8886
+=== liveQuiz bot swarm report ===
+bots joined         : 50 / 50
+reached podium      : 50 / 50
+answers sent / acked: 400 / 400 (the rest arrived after time was up)
+errors              : 0
+QUESTION delivery ms: p50 2, p95 11, max 17  (400 samples)
+REVEAL delivery ms  : p50 1, p95 5, max 7  (400 samples)
+duration            : 96.969 s
+result              : PASS
+
+# Room B: quiz 2 (5 questions)
+Bot host opened room 5412
+=== liveQuiz bot swarm report ===
+bots joined         : 50 / 50
+reached podium      : 50 / 50
+answers sent / acked: 250 / 250 (the rest arrived after time was up)
+errors              : 0
+QUESTION delivery ms: p50 3, p95 7, max 9  (250 samples)
+REVEAL delivery ms  : p50 1, p95 4, max 8  (250 samples)
+duration            : 60.998 s
+result              : PASS
+
+# Server process samples every 2 s: %cpu (ps, cumulative) and RSS KB
+37.0 62892
+37.4 127384
+26.2 128004
+21.0 128320
+17.9 129252
+14.9 127960
+13.0 128292
+11.5 128292
+10.6 130416
+ 9.8 130464
+ 9.1 128488
+ 8.5 128496
+ 7.8 128496
+ 7.4 128504
+ 7.0 128508
+ 6.7 128560
+ 6.5 129084
+ 6.2 129092
+ 6.0 129104
+ 5.8 129796
+ 5.7 130892
+ 5.6 132888
+ 5.5 131488
+ 5.3 131496
+ 5.2 131500
+ 5.0 131512
+ 4.9 131520
+ 4.7 131520
+ 4.7 131544
+ 4.6 131552
+ 4.4 131500
+ 4.7 128500
+ 4.6 128480
+ 4.5 128500
+ 4.5 128564
+ 4.4 128568
+ 4.3 128572
+ 4.2 128572
+ 4.1 128596
+ 4.0 128596
+ 4.0 128600
+ 3.9 128600
+ 3.8 128604
+ 3.7 128612
+ 3.6 128612
+ 3.6 128616
+ 3.5 128620
+ 3.5 128620
+ 3.4 128620
