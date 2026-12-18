@@ -197,6 +197,12 @@ public final class App {
             case ERROR -> {
                 String code = m.getString("code", "");
                 String text = m.getString("message", "Something went wrong.");
+                if ("REJOIN".equals(m.getString("re", ""))) {
+                    // We came back, but the game is gone (server restarted, or it ended meanwhile).
+                    goHome();
+                    error("Could not get back into the game: " + text);
+                    return;
+                }
                 if (current == null || !current.onError(code, text, m.getString("re", ""))) {
                     error(text);
                 }

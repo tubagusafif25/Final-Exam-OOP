@@ -82,7 +82,8 @@ public final class AnswerTile extends JButton {
         Graphics2D g2 = Theme.smooth(g);
         int w = getWidth();
         int h = getHeight();
-        boolean faded = mark == Mark.FADED || mark == Mark.WRONG;
+        boolean faded = mark == Mark.FADED || mark == Mark.WRONG
+                || (!isEnabled() && mark == Mark.NONE && showShortcut);
         Color bg = style.background();
         if (faded) {
             bg = Theme.mix(bg, fadeTo, 0.72);

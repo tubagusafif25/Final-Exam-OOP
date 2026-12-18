@@ -325,7 +325,7 @@ public final class HostRoomScreen extends Screen {
                 showCard(PODIUM);
             }
             case PAUSED -> {
-                pausedText.setText("\u23F8  Paused: " + m.getString("reason", ""));
+                pausedText.setText("\u26A0  Paused: " + m.getString("reason", ""));
                 pausedBanner.setVisible(true);
                 timer.freeze();
             }

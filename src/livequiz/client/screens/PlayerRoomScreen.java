@@ -308,7 +308,7 @@ public final class PlayerRoomScreen extends Screen {
             case PODIUM -> showPodium(m);
             case PAUSED -> {
                 paused = true;
-                pausedText.setText("\u23F8  " + m.getString("reason", "Paused"));
+                pausedText.setText("\u26A0  Paused: " + m.getString("reason", ""));
                 pausedBanner.setVisible(true);
                 timer.freeze();
                 setTilesEnabled(false);
@@ -390,6 +390,12 @@ public final class PlayerRoomScreen extends Screen {
         lockedIn.setText("\u2713  Locked in! Waiting for the others…");
     }
 
+    @Override
+    public void onStatus(livequiz.client.net.ServerConnection.Status status, String detail) {
+        // While the connection is down an answer could not be sent: say so by disabling the tiles.
+        setTilesEnabled(status == livequiz.client.net.ServerConnection.Status.CONNECTED && !paused);
+    }
+
     private void setTilesEnabled(boolean enabled) {
         for (AnswerTile tile : tileList) {
             tile.setEnabled(enabled && myChoice < 0);
@@ -412,7 +418,7 @@ public final class PlayerRoomScreen extends Screen {
             resultDetail.setText(streak >= 2 ? streak + " in a row" + (streak >= 3 ? ", streak bonus!" : "") : " ");
         } else if (chose < 0) {
             resultCard.setFill(Theme.INK);
-            resultTitle.setText("\u23F1  Time's up");
+            resultTitle.setText("Time's up");
             resultPoints.setText("No answer this time");
             resultDetail.setText(" ");
         } else {
