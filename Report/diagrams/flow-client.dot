@@ -1,0 +1,19 @@
+digraph R { fontname="Inter" fontsize=11 bgcolor="transparent" pad=0.1 rankdir=TB; node [fontname="Inter" fontsize=10.5 color="#585C68" fontcolor="#15161C" penwidth=1.1] edge [fontname="Inter" fontsize=9.5 color="#585C68" fontcolor="#585C68" arrowsize=0.7] nodesep=0.3 ranksep=0.28
+ node [shape=box style="rounded,filled" fillcolor="#FFFFFF"]
+ a [label="connection closed\n(EOF, error or 15 s with no data)" style="rounded,filled" fillcolor="#FFE7E1" color="#D63A1E"]
+ b [label="user chose\nto leave?" shape=diamond style=filled fillcolor="#FFF6E5"]
+ c [label="status DISCONNECTED\nback to home"]
+ d [label="status RECONNECTING\nyellow banner, answer tiles disabled"]
+ e [label="wait 1, 2, 4, 8, 8, 8 s\n(attempt n)"]
+ f [label="connect (4 s timeout)\nsend HELLO + REJOIN {pin, token}"]
+ g [label="connected?" shape=diamond style=filled fillcolor="#FFF6E5"]
+ h [label="attempts\nleft?" shape=diamond style=filled fillcolor="#FFF6E5"]
+ i [label="status LOST\nbanner: Try again / Disconnect"]
+ j [label="server reply?" shape=diamond style=filled fillcolor="#FFF6E5"]
+ k [label="JOINED / ROOM_CREATED + snapshot\nscreen restored, 'Back online.'" style="rounded,filled" fillcolor="#E3F2EA" color="#137A43"]
+ l [label="ERROR re=REJOIN\n(game gone): home + message"]
+ a -> b; b -> c [label=" yes"]; b -> d [label=" no"]; d -> e -> f -> g
+ g -> j [label=" yes"]; g -> h [label=" no"]; h -> e [label=" yes"]; h -> i [label=" no"]
+ i -> f [label=" Try again" style=dashed]
+ j -> k [label=" ok"]; j -> l [label=" refused"]
+}

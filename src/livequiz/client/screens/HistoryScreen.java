@@ -41,7 +41,7 @@ import livequiz.client.ui.Ui;
 import livequiz.common.Message;
 import livequiz.common.MessageType;
 
-/** Past games (FR-14): who won, how hard each question was, and export to CSV for a spreadsheet. */
+/** Past games (FR-13): who won, how hard each question was, and export to CSV for a spreadsheet. */
 public final class HistoryScreen extends Screen {
 
     private static final long serialVersionUID = 1L;

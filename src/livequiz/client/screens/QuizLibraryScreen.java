@@ -23,7 +23,7 @@ import livequiz.common.Message;
 import livequiz.common.MessageType;
 import livequiz.common.Quiz;
 
-/** The host's home: the saved quizzes, each with Host, Edit and Delete (FR-02, FR-13). */
+/** The host's home: the saved quizzes, each with Host, Edit and Delete (FR-01, FR-02). */
 public final class QuizLibraryScreen extends Screen {
 
     private static final long serialVersionUID = 1L;

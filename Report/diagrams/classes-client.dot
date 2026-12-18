@@ -1,0 +1,25 @@
+digraph K { fontname="Inter" fontsize=11 bgcolor="transparent" pad=0.1 rankdir=TB; newrank=true; node [fontname="Inter" fontsize=10.5 color="#585C68" fontcolor="#15161C" penwidth=1.1] edge [fontname="Inter" fontsize=9.5 color="#585C68" fontcolor="#585C68" arrowsize=0.7] nodesep=0.22 ranksep=0.5
+ node [shape=record style=filled fillcolor="#FFFFFF"]
+ Screen [label="{«abstract»\nScreen (JPanel)|+ onMessage(Message)\l+ onError(code,text,re): boolean\l+ onStatus(Status)\l+ onShown() onHidden()\l}" fillcolor="#FFF6E5"]
+ Home [label="HomeScreen"]; Lib [label="QuizLibraryScreen"]; Ed [label="QuizEditorScreen"]; Hi [label="HistoryScreen"]
+ HR [label="HostRoomScreen"]; PR [label="PlayerRoomScreen"]
+ App [label="{App|- frame, overlay, banner\l- current: Screen\l|+ show(Screen) send(Message)\l+ connect(..) goHome()\l}" color="#D63A1E" penwidth=1.6]
+ SCn [label="{ServerConnection|- channel: LineChannel\l- status, session token\l|+ connect() send() disconnect()\l- reconnect(attempt)\l}"]
+ L [label="{«interface»\nServerConnection.Listener|onMessage() onStatus()\l}" fillcolor="#FFF6E5"]
+ PC [label="{«abstract»\nPaintedComponent (JComponent)|accessible name and role\l}" fillcolor="#FFF6E5"]
+ TR [label="TimerRing"]; LB [label="LeaderboardView"]; PV [label="PodiumView"]; RB [label="RevealBars"]; AT [label="AnswerTile (JButton)"]
+ AS [label="{«enum» AnswerStyle|colour + shape\l}"]
+ {Home Lib Ed Hi HR PR} -> Screen [arrowhead=empty constraint=false]
+ App -> L [arrowhead=empty style=dashed constraint=false]
+ App -> Screen [arrowhead=vee label=" current" constraint=false]; SCn -> App [arrowhead=diamond constraint=false]
+ {TR LB PV RB} -> PC [arrowhead=empty constraint=false]
+ HR -> {TR LB PV RB AT} [arrowhead=vee style=dashed constraint=false]; AT -> AS [arrowhead=vee style=dashed constraint=false]
+
+ {rank=same; L Screen PC}
+ {rank=same; App Home Lib Ed}
+ {rank=same; SCn Hi HR PR}
+ {rank=same; TR LB PV RB AT}
+ {rank=same; AS}
+ AT -> AS [style=invis]
+ L -> App -> SCn [style=invis]; Screen -> Home -> Hi [style=invis]; PC -> Ed -> PR -> TR [style=invis]
+}

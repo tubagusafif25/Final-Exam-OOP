@@ -50,7 +50,7 @@ import livequiz.common.Question;
 import livequiz.common.Quiz;
 
 /**
- * The quiz editor (FR-13): questions on the left, the selected one on the right.
+ * The quiz editor (FR-01): questions on the left, the selected one on the right.
  * Problems are checked as you type and shown in words next to the question
  * (error prevention, H5), using the same rules the server checks.
  */

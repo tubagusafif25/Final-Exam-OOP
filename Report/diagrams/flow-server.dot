@@ -1,0 +1,21 @@
+digraph F { fontname="Inter" fontsize=11 bgcolor="transparent" pad=0.1 rankdir=TB; node [fontname="Inter" fontsize=10.5 color="#585C68" fontcolor="#15161C" penwidth=1.1] edge [fontname="Inter" fontsize=9.5 color="#585C68" fontcolor="#585C68" arrowsize=0.7] nodesep=0.3 ranksep=0.28
+ node [shape=box style="rounded,filled" fillcolor="#FFFFFF"]
+ a [label="accept() new socket" shape=box style="rounded,filled" fillcolor="#E6EEFB"]
+ b [label="new LineChannel + ClientHandler\nstart reader and writer threads"]
+ c [label="read one line\n(socket timeout 15 s, max 256 KiB)"]
+ d [label="line?" shape=diamond style=filled fillcolor="#FFF6E5"]
+ e [label="Message.parse(line)"]
+ f [label="valid JSON\nand type?" shape=diamond style=filled fillcolor="#FFF6E5"]
+ g [label="send ERROR BAD_MESSAGE\n(connection stays open)"]
+ h [label="handle(message):\nroom / quiz / history action"]
+ i [label="RoomException or\nDataAccessException?" shape=diamond style=filled fillcolor="#FFF6E5"]
+ j [label="send ERROR {code, message, re}"]
+ k [label="room broadcasts new state\nto Peers (queued, non-blocking)"]
+ x [label="onClosed(reason):\nroom.disconnected(this)\nmark offline / pause if host\nremove client" style="rounded,filled" fillcolor="#FFE7E1" color="#D63A1E"]
+ a -> b -> c -> d
+ d -> e [label=" yes"]
+ d -> x [label=" EOF, reset or\n 15 s silence"]
+ e -> f; f -> g [label=" no"]; f -> h [label=" yes"]
+ h -> i; i -> j [label=" yes"]; i -> k [label=" no"]
+ g -> c [constraint=false]; j -> c [constraint=false]; k -> c [constraint=false]
+}

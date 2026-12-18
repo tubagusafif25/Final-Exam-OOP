@@ -1,0 +1,27 @@
+{
+  "_comment": "Results of docs/user-test-checklist.md as reported by the author. status: pass | fail | not-run | unknown",
+  "environment": "",
+  "items": [
+    ["A1", "Build with build.bat", "unknown", ""],
+    ["A2", "Server starts and shows its LAN address", "unknown", ""],
+    ["A3", "App on a second laptop finds the server", "unknown", ""],
+    ["B1", "Create and save a quiz in the editor", "unknown", ""],
+    ["B2", "Editor blocks an invalid question", "unknown", ""],
+    ["B3", "Host a quiz; lobby shows the PIN", "unknown", ""],
+    ["B4", "Wrong PIN gives a clear error", "unknown", ""],
+    ["B5", "Join with the right PIN", "unknown", ""],
+    ["B6", "Duplicate nickname refused", "unknown", ""],
+    ["B7", "Chat and reactions reach both screens", "unknown", ""],
+    ["B8", "Answer with mouse and keys 1-4", "unknown", ""],
+    ["B9", "Play to the podium", "unknown", ""],
+    ["B10", "Export CSV opens in a spreadsheet", "unknown", ""],
+    ["C1", "Player Wi-Fi off and on: back with score", "unknown", ""],
+    ["C2", "Host app closed: players see Paused", "unknown", ""],
+    ["C3", "Host back within 60 s: game resumes", "unknown", ""],
+    ["C4", "Server closed: Reconnecting, then Try again", "unknown", ""],
+    ["C5", "Server restarted + Try again: clear message", "unknown", ""],
+    ["C6", "App started with no server: friendly error", "unknown", ""]
+  ],
+  "sus": [],
+  "tasks": ""
+}
