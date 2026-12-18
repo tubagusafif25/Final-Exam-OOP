@@ -1,6 +1,10 @@
 out/
+dist/
 data/
 *.class
 *.log
+*.db
+*.db-wal
+*.db-shm
 Report/_build/
 __pycache__/
